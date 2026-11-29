@@ -2837,7 +2837,7 @@ input, select, textarea {
 			background: rgba(0, 0, 0, 0.01);
 			cursor: pointer;
 			height: 100%;
-			opacity: 0;
+			opacity: 0.7;
 			position: absolute;
 			top: 0;
 			width: 50%;
@@ -2898,7 +2898,7 @@ input, select, textarea {
 			color: #fff;
 			height: 4em;
 			line-height: 4em;
-			opacity: 0;
+			opacity: 0.7;
 			position: absolute;
 			right: 0;
 			text-align: center;
