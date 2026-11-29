@@ -93,44 +93,4 @@
 
 			}
 
-	// Main Sections: Two.
-
-		// Initialize on DOM ready so photos work before all images finish loading.
-			$(function() {
-
-				$('#two').poptrox({
-					caption: function($a) { return $a.next('h3').text(); },
-					overlayColor: '#2c2c2c',
-					overlayOpacity: 0.85,
-					popupCloserText: '',
-					popupLoaderText: '',
-					selector: '.work-item a.image',
-					usePopupCaption: true,
-					usePopupDefaultStyling: false,
-					usePopupEasyClose: false,
-					usePopupNav: true,
-					windowMargin: (breakpoints.active('<=small') ? 0 : 50)
-				});
-
-				// Keep gallery links and controls usable with the keyboard.
-				$('#two .work-item a.image').attr({ tabindex: 0, role: 'button' }).on('keydown', function(event) {
-					if (event.key === 'Enter' || event.key === ' ') {
-						event.preventDefault();
-						event.stopPropagation();
-						$(this).trigger('click');
-					}
-				});
-				$('.poptrox-popup .nav-previous').attr({ role: 'button', tabindex: 0, 'aria-label': 'Previous photo' });
-				$('.poptrox-popup .nav-next').attr({ role: 'button', tabindex: 0, 'aria-label': 'Next photo' });
-				$('.poptrox-popup .closer').attr({ role: 'button', tabindex: 0, 'aria-label': 'Close gallery' });
-				$('.poptrox-popup [role="button"]').on('keydown', function(event) {
-					if (event.key === 'Enter' || event.key === ' ') {
-						event.preventDefault();
-						event.stopPropagation();
-						$(this).trigger('click');
-					}
-				});
-
-			});
-
 })(jQuery);
