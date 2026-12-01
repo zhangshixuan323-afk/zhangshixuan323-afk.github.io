@@ -1,0 +1,50 @@
+/* Academic typography and compact CV entries. */
+body, input, select, textarea, button {
+    font-family: Lato, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif;
+}
+#main { font-size: 15.5px; line-height: 1.55; color: #4a4a4a; padding: 6em 3em 3em; }
+#main > section { border-top: 0; margin: 0 0 2.75em; padding: 0; }
+#main h2, #main header.major h2 { font-size: 1em; font-weight: 700; line-height: 1.4; letter-spacing: 0.1em; text-transform: uppercase; color: #555; margin: 0 0 1.13em; }
+#main h2::after { content: ''; display: block; width: 34px; height: 2px; margin-top: 0.5em; background: #3879ac; }
+#main h3 { font-size: 1em; font-weight: 700; line-height: 1.5; color: #2a2a2a; margin: 0.2em 0 0.5em; }
+#main p { margin: 0 0 0.9em; }
+#main a { color: #2276c4; border-bottom: 0; }
+#main a:hover { color: #195790 !important; text-decoration: underline; }
+#main strong, #main b { color: #333; font-weight: 700; }
+#header .profile-name { color: #fff; font-size: 1.5em; font-weight: 700; margin: 0 0 0.6em; }
+#header h1 { font-size: 20px; line-height: 1.75; }
+#footer .contact-link { font-size: 14px; margin: 0 0 1em; overflow-wrap: anywhere; }
+#footer .contact-link a { color: rgba(255,255,255,0.75); border: 0; }
+.cv-timeline { list-style: none; padding: 0 0 0 4px; margin: 0; }
+.cv-timeline li { position: relative; margin: 0; padding: 0 0 1.3em 20px; border-left: 2px solid #e1e8ee; }
+.cv-timeline li::before { content: ''; position: absolute; width: 8px; height: 8px; border-radius: 50%; background: #7da2bf; left: -5px; top: 0.55em; }
+.cv-timeline li:last-child { padding-bottom: 0; }
+#main .cv-timeline h3 { margin: 0 0 0.2em; }
+#main .cv-timeline p { margin: 0 0 0.25em; }
+#main .entry-date { color: #888; font-size: 0.9em; font-style: italic; }
+.paper-entry { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 14px; align-items: start; }
+.paper-figure { position: relative; display: block; background: #fff; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); margin-top: 0.25em; }
+.paper-figure img { display: block; width: 100%; height: auto; border-radius: 3px; }
+.paper-badge { position: absolute; left: -8px; top: -9px; background: #1a56a0; color: #fff; padding: 0 7px; font-size: 11px; font-weight: 700; line-height: 1.7; border-radius: 2px; }
+.paper-figure:focus-visible { outline: 3px solid #2276c4; outline-offset: 5px; }
+#main .paper-entry h3 { margin: 0 0 0.2em; }
+#main .paper-authors { font-size: 0.923em; line-height: 1.5; color: #4d4d4d; margin-bottom: 0.3em; }
+#main .paper-status { color: #777; font-size: 0.9em; margin-bottom: 0.35em; }
+.paper-links { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.paper-links li { padding: 0; }
+#main .paper-links a { display: inline-block; padding: 0 8px; border: 1px solid #d6dfe6; border-radius: 2px; font-size: 13px; line-height: 1.65; }
+#main .album-intro { margin-top: 0; color: #888; }
+#main .photo-album h3 { margin-top: 0.8em; }
+#main .photo-album p { font-size: 0.85em; margin-bottom: 0; }
+@media screen and (max-width: 980px) {
+    #main { padding: 3em 2.5em; }
+}
+@media screen and (max-width: 600px) {
+    #main { padding: 2.5em 1.5em; }
+    .paper-entry { grid-template-columns: minmax(0, 1fr); gap: 1em; }
+    .paper-figure { width: calc(100% - 8px); max-width: 320px; margin: 0.5em 0 0 8px; }
+}
+
+#photo-viewer #album-title { color: #eee; font-size: 1.05em; text-transform: none; letter-spacing: normal; margin: 0; }
+#photo-viewer #album-title::after { display: none; }
+#photo-viewer #photo-position { margin: 0; color: #eee; }
