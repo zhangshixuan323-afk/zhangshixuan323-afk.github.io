@@ -3250,3 +3250,11 @@ input, select, textarea {
 
 /* Keep the contact address within the sidebar and narrow screens. */
 #footer h1 { overflow-wrap: anywhere; }
+
+/* Research papers */
+.paper-entry h3 { margin-bottom: 0.55em; font-size: 1.15em; line-height: 1.5; }
+.paper-entry p { margin-bottom: 0.75em; }
+.paper-authors { font-size: 0.95em; }
+.paper-status { color: #666; }
+.paper-links { display: flex; flex-wrap: wrap; gap: 1.25em; list-style: none; padding: 0; margin: 0; font-size: 0.9em; }
+.paper-links li { padding: 0; }
